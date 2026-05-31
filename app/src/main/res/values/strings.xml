@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Win11桌面模拟器</string>
+    <string name="start_menu_toast">开始菜单开发中</string>
+    <string name="opening_prefix">正在打开 </string>
+    <string name="this_pc">此电脑</string>
+    <string name="recycle_bin">回收站</string>
+    <string name="xige">xige</string>
+    <string name="xi_music">xi音乐</string>
+    <string name="xi_office">xi office</string>
+    <string name="settings">设置</string>
+    <string name="wallpaper_settings">壁纸设置</string>
+    <string name="bing_daily">Bing每日风景</string>
+    <string name="local_album">本地相册</string>
+    <string name="solid_color">纯色背景</string>
+    <string name="update_now">立即更新壁纸</string>
+    <string name="restore_default">恢复默认</string>
+    <string name="current_wallpaper">当前壁纸预览</string>
+    <string name="no_network_hint">无网络连接，使用默认壁纸</string>
+</resources>
